@@ -1,0 +1,1 @@
+Sam: ik vond het een erg leuk project en zeker erg uitdagend. ik heb zoveel mijn best gedaan om de website er zo goed mogelijk uit te laten zien, ik vond het op sommige momenten wel moeilijk om de indeling te laten kloppen maar dat is in de lessen allemaal goed uitgelegd. geen verdere informatie van toepassing.

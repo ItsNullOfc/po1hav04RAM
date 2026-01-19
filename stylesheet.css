@@ -1,0 +1,135 @@
+html {
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+
+body {
+    background-color: lightcyan;
+}
+
+.header {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 24px;
+}
+    .topnav {
+  background-color: darkblue;
+  overflow: hidden;
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Add a color to the active/current link */
+.topnav a.active {
+  background-color:rgb(35, 46, 202);
+  color: white;
+}
+
+
+body {
+  background-color: #ccc;
+  font-family: sans-serif;
+  padding: 10px;
+}
+
+
+
+
+.info1 {
+   box-sizing: border-box;
+    margin: 1px;
+    padding: 5px;
+    background-color: white;
+    border: 2px solid navy;
+    border-radius: 1px;
+    min-height: auto;
+    width: 100%;
+    text-align: center;
+}
+
+.info2 {
+    box-sizing: border-box;
+    margin: 1px;
+    padding: 5px;
+    background-color: white;
+    border: 2px solid navy;
+    border-radius: 1px;
+    min-height: auto;
+    max-width: 49%;
+    text-align: center;
+}
+.info3 {
+    box-sizing: border-box;
+    margin: 1px;
+    padding: 5px;
+    background-color: white;
+    border: 2px solid navy;
+    border-radius: 2px;
+    height: auto;
+    max-width: 49%;
+    text-align: center;
+}
+.info4 {
+    box-sizing: border-box;
+    margin: 1px;
+    padding: 5px;
+    background-color: white;
+    border: 2px solid navy;
+    border-radius: 1px;
+    clear: both;
+    overflow: auto;
+    min-height: auto;
+    width: 100%;
+    text-align: center;
+}
+
+/* Make .info2 and .info3 auto-height and equal-height on wider screens */
+.row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: nowrap; /* side-by-side on larger screens */
+  overflow-x: visible;
+  align-items: stretch; /* children stretch to match the tallest */
+}
+.row .info2,
+.row .info3 {
+  float: none;
+  max-width: none;
+  flex: 1 1 50%;
+  width: 50%;
+  box-sizing: border-box;
+  display: flex; /* make children flex columns so content flows naturally */
+  flex-direction: column;
+  padding: 8px;
+  min-height: 0; /* allow equal-height behavior and proper overflow handling */
+}
+
+/* Stack on small screens and keep auto-height */
+@media (max-width: 600px) {
+  .row {
+    flex-wrap: wrap; /* allow stacking */
+  }
+  .row .info2,
+  .row .info3 {
+    flex: 1 1 100%;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+  }
+}
